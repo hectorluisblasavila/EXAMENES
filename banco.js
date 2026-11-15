@@ -7431,7 +7431,7 @@ const bancoPreguntas = [
     explicacion: "Locality is the most specific level in the sequence from the notebook."
 },
 
-[
+
 {
     id: 594,
     curso: "CTA",
@@ -8531,8 +8531,8 @@ const bancoPreguntas = [
     traduccionesOpciones: ["", "", "", ""],
     correcta: 1,
     explicacion: "El PVC es un plástico utilizado para fabricar tubos."
-}
-]
+},
+
 
 
 ];

@@ -1,8 +1,4 @@
 const bancoPreguntas = [
-
- 
-
-[
 {
 id: 1,
 curso: "CTA",
@@ -1103,6 +1099,5 @@ traduccionesOpciones: ["", "", "", ""],
 correcta: 0,
 explicacion: "Reducir, reutilizar, reciclar y cuidar los recursos naturales ayuda a disminuir la contaminación y proteger el planeta."
 }
-]
 
 ];
